@@ -7,6 +7,12 @@ Chat with your documents. Upload PDFs, ask questions, and get answers in which e
 - **Postgres + pgvector**: data, chunks, embeddings and the job queue (pg-boss)
 - **S3-compatible storage**: PDFs and per-page Markdown (RustFS locally)
 
+# System-design with tradeoff
+- https://gist.github.com/Girishbari/f8337b81290286ae1224a60b37dea306 
+
+# Short demo
+- https://youtu.be/Y6U0UCYGngI
+
 ## Environment
 
 Copy the example file and fill in the keys:
