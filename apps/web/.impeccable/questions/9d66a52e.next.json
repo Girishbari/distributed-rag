@@ -1,0 +1,220 @@
+{
+ "title": "Choose the visual world for distributed-rag",
+ "question": "The roll assigned The Marked-up Copy. Keep it, take an alternate, or re-roll.",
+ "options": [
+  {
+   "id": "assigned",
+   "label": "The Marked-up Copy",
+   "kicker": "THE ROLL",
+   "lineage": "a printed policy someone actually checked, highlighter and pen in hand",
+   "thesis": "Every answer arrives with its source page beside it, the quote swiped in highlighter.",
+   "palette": [
+    "#fbfbf8",
+    "#1c1d1f",
+    "#f4e94a",
+    "#c8321e",
+    "#8a8d91"
+   ],
+   "materials": [
+    "cool white bond paper",
+    "fluorescent highlighter for verified quotes only",
+    "red pen for not found and failed"
+   ],
+   "viewport": "Three columns: document tray with version and status stamps, the question and answer, and the cited page sheet with the quote highlighted.",
+   "risk": "Paper-and-highlighter can tip into skeuomorphic trope; it must stay a crisp sheet, never cream or textured.",
+   "raised": [
+    {
+     "from": "challenger-exposure-record",
+     "raise": "States are marks, not colours: processing is a hatch, failed is a struck rule, ready is plain."
+    },
+    {
+     "from": "challenger-high-density",
+     "raise": "The document tray keeps a strict hairline module grid, statuses set small with no whitespace inflation."
+    },
+    {
+     "from": "challenger-transit",
+     "raise": "Processing reads as stations on one line: uploaded, pages 12/50, chunked, embedded, ready."
+    },
+    {
+     "from": "challenger-labanotation",
+     "raise": "Length encodes quantity: a progress rule's length is exactly the pages converted."
+    }
+   ]
+  },
+  {
+   "id": "model-pick",
+   "label": "Tick-and-Tie Working Papers",
+   "kicker": "IMPECCABLE’S PICK",
+   "lineage": "auditors' working papers, every figure ticked and agreed to source",
+   "thesis": "Each answer is a working paper: every claim carries a tick keyed to the page it was agreed to.",
+   "palette": [
+    "#f6f8f4",
+    "#14201a",
+    "#2f6f4f",
+    "#b0412e",
+    "#c9d4cc"
+   ],
+   "materials": [
+    "green-ruled analysis paper",
+    "audit tick marks",
+    "cross-reference codes"
+   ],
+   "viewport": "A ruled ledger: documents as schedules down the left, the answer as a ticked line item, a legend of ticks resolving to page and quote.",
+   "risk": "My top candidate; ledger green can read as a finance tool rather than a document reader."
+  },
+  {
+   "id": "challenger-reference-setting",
+   "label": "Centre-Rail Reference Edition",
+   "verdict": "competitive",
+   "lineage": "wide-margin critical editions with apparatus",
+   "thesis": "The answer is set like an edition, citation keys running in a rail and the apparatus hanging in the margin.",
+   "palette": [
+    "#efeae0",
+    "#161514",
+    "#c23b22"
+   ],
+   "materials": [
+    "one-pixel ruled hairlines",
+    "vermilion letter-keys",
+    "no radius anywhere"
+   ],
+   "viewport": "Answer in a short-measure column, a vermilion key rail beside it, quotes and page numbers in the wide margin.",
+   "case": "Fuses well: citation keys are exactly the product's mechanism; loses on audience, employees do not read critical editions.",
+   "risk": "Literary and slow-looking for a quick reviewer click-through.",
+   "hero": "https://impeccable.style/worlds/cards/rw-centre-rail-reference-setting-hero.webp"
+  },
+  {
+   "id": "challenger-exposure-record",
+   "label": "Darkroom Exposure Record",
+   "verdict": "declined",
+   "lineage": "printer's exposure cards over a zone ramp",
+   "thesis": "Translucent sheets over a tonal ramp, hatching as state.",
+   "palette": [
+    "#1a1a1a",
+    "#7a7a7a",
+    "#e6e6e6",
+    "#c2187a"
+   ],
+   "materials": [
+    "tracing paper",
+    "hatching"
+   ],
+   "viewport": "Overlapping sheets for documents and answers.",
+   "case": "Fuses poorly: neither reviewers nor employees know darkroom craft.",
+   "kept": "States as marks rather than colours.",
+   "risk": "Opaque to the audience.",
+   "hero": "https://impeccable.style/worlds/cards/operate-b-exposure-record-zone-sheets-hero.webp"
+  },
+  {
+   "id": "challenger-high-density",
+   "label": "Japanese High-Density Web",
+   "verdict": "declined",
+   "lineage": "packed module portals",
+   "thesis": "Every document and status packed into ruled modules.",
+   "palette": [
+    "#ffffff",
+    "#111111",
+    "#d7261e",
+    "#cccccc"
+   ],
+   "materials": [
+    "hairline modules",
+    "red tabs"
+   ],
+   "viewport": "A mosaic of document modules with tabs.",
+   "case": "Fuses poorly: density fights the one-answer focus.",
+   "kept": "Hairline module discipline in the document tray.",
+   "risk": "Noisy for a trust-first reader.",
+   "hero": "https://impeccable.style/worlds/cards/japanese-high-density-web-hero.webp"
+  },
+  {
+   "id": "challenger-transit",
+   "label": "Midnight Transit Diagram",
+   "verdict": "declined",
+   "lineage": "enamel metro maps",
+   "thesis": "Documents as lines, processing as stations.",
+   "palette": [
+    "#14203f",
+    "#f2f2ee",
+    "#d63a2f",
+    "#2c6fd6",
+    "#e3a21a"
+   ],
+   "materials": [
+    "enamel",
+    "45-degree lines"
+   ],
+   "viewport": "A route map of the write path.",
+   "case": "Fuses poorly beyond the processing status.",
+   "kept": "Processing as stations on one line.",
+   "risk": "Decoration once processing ends.",
+   "hero": "https://impeccable.style/worlds/cards/wayfinding-cartography-signage-midnight-transit-diagram-hero.webp"
+  },
+  {
+   "id": "challenger-labanotation",
+   "label": "Labanotation Score",
+   "verdict": "declined",
+   "lineage": "dance notation",
+   "thesis": "A centre staff where length is duration.",
+   "palette": [
+    "#ffffff",
+    "#111111",
+    "#d9d9d9"
+   ],
+   "materials": [
+    "score paper",
+    "shaded blocks"
+   ],
+   "viewport": "A vertical staff of questions.",
+   "case": "Fuses poorly: no audience link.",
+   "kept": "Length encodes exact quantity.",
+   "risk": "Unreadable without a key.",
+   "hero": "https://impeccable.style/worlds/cards/notation-diagram-systems-labanotation-hero.webp"
+  },
+  {
+   "id": "challenger-catalog",
+   "label": "Convention Circle Catalog",
+   "verdict": "declined",
+   "lineage": "doujin event catalogs",
+   "thesis": "Thousands of stamp-size cells, the chosen ones circled in pen.",
+   "palette": [
+    "#e9e6df",
+    "#151515",
+    "#2f8fd1"
+   ],
+   "materials": [
+    "newsprint",
+    "biro circles"
+   ],
+   "viewport": "A grid of document thumbnails.",
+   "case": "Fuses poorly: users have a handful of documents, not thousands.",
+   "kept": "The active item circled in pen.",
+   "risk": "Wrong scale for 10 documents.",
+   "hero": "https://impeccable.style/worlds/cards/pop-culture-shelf-doujin-event-catalog-hero.webp"
+  }
+ ],
+ "reroll": {
+  "registers": [
+   "safer",
+   "bolder"
+  ]
+ },
+ "canon": true,
+ "canonCard": {
+  "label": "The category standard",
+  "thesis": "The familiar chat-with-your-docs app, executed impeccably.",
+  "palette": [
+   "#ffffff",
+   "#111827",
+   "#4f46e5"
+  ],
+  "materials": [
+   "neutral grey UI",
+   "message bubbles",
+   "citation chips"
+  ],
+  "viewport": "Sidebar of documents, centred chat bubbles, citations as small chips under each answer.",
+  "risk": "Indistinguishable from every RAG demo a reviewer has seen."
+ },
+ "steer": true
+}

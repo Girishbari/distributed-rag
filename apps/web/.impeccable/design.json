@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "title": "Design System: distributed-rag",
+  "extensions": {
+    "colorMeta": {
+      "rubric": { "role": "primary", "displayName": "Rubric Vermilion", "canonical": "#c23a2a", "tonalRamp": ["#3a0f0a", "#5e1810", "#842418", "#c23a2a", "#d6604f", "#e48b7d", "#efb7ad", "#f8e1dc"] },
+      "paper": { "role": "neutral", "displayName": "Bone Paper", "canonical": "#f3eee3", "tonalRamp": ["#2b2822", "#4a463d", "#6d685c", "#948e80", "#bab3a4", "#d8d1c2", "#ebe4d6", "#f3eee3"] },
+      "paper-deep": { "role": "neutral", "displayName": "Deep Bone", "canonical": "#ebe4d6", "tonalRamp": ["#2a2720", "#48433a", "#6b6558", "#918a7c", "#b8b0a0", "#d6cebe", "#ebe4d6", "#f6f2ea"] },
+      "ink": { "role": "neutral", "displayName": "Iron Ink", "canonical": "#1a1a1a", "tonalRamp": ["#1a1a1a", "#2e2e2e", "#454545", "#5e5e5e", "#7a7a7a", "#9a9a9a", "#c4c4c4", "#ececec"] },
+      "slate": { "role": "neutral", "displayName": "Slate", "canonical": "#6b6b6b", "tonalRamp": ["#1f1f1f", "#353535", "#4f4f4f", "#6b6b6b", "#8a8a8a", "#aaaaaa", "#cbcbcb", "#ececec"] },
+      "ash": { "role": "neutral", "displayName": "Ash", "canonical": "#b7b7b7", "tonalRamp": ["#262626", "#404040", "#5c5c5c", "#7a7a7a", "#999999", "#b7b7b7", "#d4d4d4", "#efefef"] },
+      "rule-soft": { "role": "neutral", "displayName": "Soft Rule", "canonical": "#cfc7b7", "tonalRamp": ["#29261f", "#454037", "#655e52", "#88806f", "#aca390", "#cfc7b7", "#e2dccf", "#f2eee6"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Product name on the title (sign-in) page only." },
+      "headline": { "displayName": "Headline", "purpose": "Each entry's question, light weight, balanced, max 28ch." },
+      "title": { "displayName": "Title", "purpose": "Masthead wordmark, tracked uppercase beside the crosshair." },
+      "body": { "displayName": "Body", "purpose": "Answer text at a 62ch measure." },
+      "note": { "displayName": "Note", "purpose": "Margin source notes; quotes set italic." },
+      "label": { "displayName": "Apparatus", "purpose": "Tracked uppercase metadata: statuses, versions, pages, counts, field labels, button text." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease-damped", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "The only easing curve; all transitions and arrivals." },
+      { "name": "control-state", "value": "180ms", "purpose": "Button fill and colour changes." },
+      { "name": "binding-highlight", "value": "200ms", "purpose": "Binding curve opacity on key hover." },
+      { "name": "note-highlight", "value": "300ms", "purpose": "Source note Deep Bone wash." },
+      { "name": "progress-fill", "value": "400ms", "purpose": "Library progress rule scaling from the left." },
+      { "name": "note-rule-in", "value": "520ms", "purpose": "Source notes revealed left to right on answer arrival." },
+      { "name": "binding-draw", "value": "700ms", "purpose": "Binding curves drawn from key to note on answer arrival." },
+      { "name": "detent-pulse", "value": "1.1s alternate infinite", "purpose": "Live progress step detent." }
+    ],
+    "breakpoints": [
+      { "name": "stacked", "value": "1100px", "purpose": "At and below: library becomes a drawer, entries collapse to rail plus one column, bindings hidden." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Rubric-filled square action for the main submit (Ask, Sign in).",
+      "html": "<button class=\"ds-btn-primary\">Ask</button>",
+      "css": ".ds-btn-primary { font-family: \"Source Serif 4\", Georgia, serif; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; line-height: 1.4; padding: 0.7em 1.2em; background: #c23a2a; color: #f3eee3; border: 1px solid #c23a2a; border-radius: 0; cursor: pointer; transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1), color 180ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-primary:hover { background: #1a1a1a; border-color: #1a1a1a; } .ds-btn-primary:focus-visible { outline: 1px solid #c23a2a; outline-offset: 3px; } .ds-btn-primary:disabled { background: transparent; border-color: #b7b7b7; color: #b7b7b7; cursor: not-allowed; }"
+    },
+    {
+      "name": "Ruled Button",
+      "kind": "button",
+      "refersTo": "button-ruled",
+      "description": "Rubric-stroked square action that fills on hover (Add a document).",
+      "html": "<button class=\"ds-btn-ruled\"><span>Add a document</span><svg width=\"11\" height=\"11\" viewBox=\"0 0 11 11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" aria-hidden=\"true\"><path d=\"M5.5 0v11M0 5.5h11\"/></svg></button>",
+      "css": ".ds-btn-ruled { display: inline-flex; align-items: center; gap: 0.75em; font-family: \"Source Serif 4\", Georgia, serif; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; line-height: 1.4; padding: 0.7em 1.2em; background: transparent; color: #c23a2a; border: 1px solid #c23a2a; border-radius: 0; cursor: pointer; transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1), color 180ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-ruled:hover { background: #c23a2a; color: #f3eee3; } .ds-btn-ruled:focus-visible { outline: 1px solid #c23a2a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Text Button",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Boxless apparatus action with a hairline underline on hover (Sign out, New version, Delete).",
+      "html": "<button class=\"ds-btn-text\">New version</button>",
+      "css": ".ds-btn-text { font-family: \"Source Serif 4\", Georgia, serif; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; line-height: 1.4; background: none; border: 0; border-bottom: 1px solid transparent; padding: 0; color: #1a1a1a; cursor: pointer; } .ds-btn-text:hover { border-bottom-color: currentColor; } .ds-btn-text:focus-visible { outline: 1px solid #c23a2a; outline-offset: 3px; } .ds-btn-text:disabled { color: #b7b7b7; cursor: not-allowed; }"
+    },
+    {
+      "name": "Ruled Input",
+      "kind": "input",
+      "refersTo": "input-ruled",
+      "description": "Transparent square field with an ink hairline that turns rubric on focus.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Email</span><input class=\"ds-input\" placeholder=\"Ask about your documents\"></label>",
+      "css": ".ds-field { display: grid; gap: 0.4rem; font-family: \"Source Serif 4\", Georgia, serif; color: #1a1a1a; } .ds-field-label { font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; line-height: 1.4; } .ds-input { font: inherit; font-size: 17px; width: 100%; padding: 0.7em 0.9em; background: transparent; color: #1a1a1a; border: 1px solid #1a1a1a; border-radius: 0; caret-color: #c23a2a; } .ds-input::placeholder { color: #6b6b6b; } .ds-input:focus { outline: none; border-color: #c23a2a; }"
+    },
+    {
+      "name": "Masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Crosshair and tracked wordmark left, account and sign-out right, ink rule beneath.",
+      "html": "<header class=\"ds-masthead\"><h1 class=\"ds-masthead-title\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 18 18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"9\" r=\"4.5\"/><path d=\"M9 0v18M0 9h18\"/></svg>distributed-rag</h1><div class=\"ds-masthead-account\"><span class=\"ds-muted\">test@example.com</span><button class=\"ds-masthead-link\">Sign out</button></div></header>",
+      "css": ".ds-masthead { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 2rem; background: #f3eee3; color: #1a1a1a; border-bottom: 1px solid #1a1a1a; font-family: \"Source Serif 4\", Georgia, serif; } .ds-masthead-title { display: flex; align-items: center; gap: 0.9rem; margin: 0; font-size: 1.15rem; font-weight: 400; letter-spacing: 0.28em; text-transform: uppercase; } .ds-masthead-account { display: flex; align-items: center; gap: 1.5rem; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; } .ds-muted { color: #6b6b6b; } .ds-masthead-link { font: inherit; letter-spacing: inherit; text-transform: inherit; background: none; border: 0; border-bottom: 1px solid transparent; padding: 0; color: inherit; cursor: pointer; } .ds-masthead-link:hover { border-bottom-color: currentColor; } .ds-masthead-link:focus-visible { outline: 1px solid #c23a2a; outline-offset: 3px; }"
+    },
+    {
+      "name": "Library Item",
+      "kind": "custom",
+      "refersTo": "library-item",
+      "description": "Keyed register row: rubric index, name, apparatus metadata, progress rule, text actions.",
+      "html": "<ol class=\"ds-lib\"><li class=\"ds-lib-item\"><span class=\"ds-lib-index\">03</span><div><p class=\"ds-lib-name\">Leave Policy 2026.pdf</p><div class=\"ds-progress\"><span style=\"transform: scaleX(0.42)\"></span></div><div class=\"ds-lib-meta\"><span>V2</span><span>Reading pp. 11 / 26</span></div></div></li><li class=\"ds-lib-item\" data-status=\"failed\"><span class=\"ds-lib-index\">04</span><div><p class=\"ds-lib-name\">Travel Rules (scanned).pdf</p><div class=\"ds-lib-meta\"><span>V1</span><span class=\"ds-rubric\">Failed</span></div></div></li></ol>",
+      "css": ".ds-lib { list-style: none; margin: 0; padding: 0; font-family: \"Source Serif 4\", Georgia, serif; color: #1a1a1a; font-variant-numeric: tabular-nums; } .ds-lib-item { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 0 0.5rem; padding: 0.9rem 0; border-top: 1px solid #cfc7b7; } .ds-lib-item:last-child { border-bottom: 1px solid #cfc7b7; } .ds-lib-index { color: #c23a2a; font-size: 0.9rem; padding-top: 0.1rem; } .ds-lib-name { margin: 0; line-height: 1.3; } .ds-lib-item[data-status=\"failed\"] .ds-lib-name { text-decoration: line-through; text-decoration-color: #c23a2a; } .ds-lib-meta { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; margin-top: 0.4rem; color: #6b6b6b; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; } .ds-rubric { color: #c23a2a; } .ds-progress { position: relative; height: 1px; margin: 0.55rem 0 0.1rem; background: #cfc7b7; } .ds-progress span { position: absolute; inset: 0; background: #c23a2a; transform-origin: left; transition: transform 400ms cubic-bezier(0.22, 1, 0.36, 1); }"
+    },
+    {
+      "name": "Key Rail and Source Note",
+      "kind": "custom",
+      "refersTo": "rail-key",
+      "description": "Signature apparatus: a rail key bound to a bracketed margin note quoting document, version and page.",
+      "html": "<div class=\"ds-apparatus\"><div class=\"ds-rail\"><a class=\"ds-rail-key\" href=\"#ds-note-a\">A</a><a class=\"ds-rail-key\" href=\"#ds-note-b\">B</a></div><div class=\"ds-notes\"><aside class=\"ds-note\" id=\"ds-note-a\"><p class=\"ds-note-ref\"><span class=\"ds-rubric\">A</span><span>Leave Policy 2026.pdf · v1 · p. 7</span></p><p class=\"ds-note-quote\">“Unused sick leave may be rolled over into the following calendar year, up to a maximum of five (5) days.”</p></aside><aside class=\"ds-note\" id=\"ds-note-b\"><p class=\"ds-note-ref\"><span class=\"ds-rubric\">B</span><span>Leave Policy 2026.pdf · v1 · p. 8</span></p><p class=\"ds-note-quote\">“Any balance in excess of the carry-forward limit shall lapse on 31 December.”</p></aside></div></div>",
+      "css": ".ds-apparatus { display: grid; grid-template-columns: 3rem minmax(14rem, 20rem); column-gap: 1.5rem; font-family: \"Source Serif 4\", Georgia, serif; color: #1a1a1a; background: #f3eee3; padding: 1rem; } .ds-rail { position: relative; display: flex; flex-direction: column; align-items: center; gap: 0.6rem; border-left: 1px solid #cfc7b7; border-right: 1px solid #cfc7b7; padding: 0.3rem 0; } .ds-rail::before, .ds-rail::after { content: \"\"; position: absolute; left: 50%; width: 5px; height: 5px; margin-left: -2.5px; background: #c23a2a; } .ds-rail::before { top: -3px; } .ds-rail::after { bottom: -3px; } .ds-rail-key { color: #c23a2a; font-size: 0.95rem; text-decoration: none; line-height: 1; padding: 0.15em 0.3em; } .ds-rail-key:hover, .ds-rail-key:focus-visible { background: #c23a2a; color: #f3eee3; outline: none; } .ds-notes { display: grid; align-content: start; gap: 1.1rem; } .ds-note { position: relative; padding: 0.1rem 0 0.1rem 1rem; border-left: 1px solid #c23a2a; font-size: 0.88rem; line-height: 1.5; transition: background-color 300ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-note::before, .ds-note::after { content: \"\"; position: absolute; left: 0; width: 0.5rem; height: 1px; background: #c23a2a; } .ds-note::before { top: 0; } .ds-note::after { bottom: 0; } .ds-note:hover, .ds-note:target { background: #ebe4d6; } .ds-note-ref { display: flex; gap: 0.6rem; margin: 0 0 0.3rem; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; line-height: 1.4; } .ds-rubric { color: #c23a2a; } .ds-note-quote { margin: 0; font-style: italic; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Reference Edition",
+    "overview": "The interface is a printed critical edition, not a chat. Each answer is set text; its sources are the apparatus. A narrow centre rail of vermilion keys binds each claim in the answer to a margin note that quotes the document, version and page. Every surface is bone paper, iron-black ink and one rubric red, ruled with 1px hairlines and nothing else: no fills for grouping, no rounded corners, no shadows.\n\nDensity is that of a well-set book page: a short reading measure (62ch), generous vertical rhythm between entries, and small tracked uppercase labels carrying all the bookkeeping (statuses, versions, page numbers, counts). One serif, Source Serif 4 with optical sizing, does everything from the sign-in title to the margin quotes; hierarchy comes from size, weight and tracking, never from a second family.\n\nMotion is damped and functional. Bindings draw in when an answer arrives, notes are ruled in from the left, progress steps are struck through as they complete. All of it is removed under reduced motion. The chat-bubble RAG layout is rejected outright.",
+    "keyCharacteristics": [
+      "Bone paper, iron ink, one rubric vermilion.",
+      "One serif family, optically sized, tabular figures everywhere.",
+      "1px hairline rules as the only structure; square corners throughout.",
+      "Answer, key rail, margin note: a three-column edition grid on wide screens.",
+      "Tracked uppercase apparatus labels for all metadata."
+    ],
+    "rules": [
+      { "name": "The Rubricator's Rule", "body": "Vermilion marks keys, actions and failure. If a red element is neither something to follow, something to press, nor something that went wrong, it should be ink.", "section": "colors" },
+      { "name": "The Two Rules Rule", "body": "Structure uses exactly two hairline weights of colour: Iron Ink for frame edges (masthead, sidebar, composer, inputs) and Soft Rule for divisions inside a column. Never a filled panel to separate content.", "section": "colors" },
+      { "name": "The One Voice Rule", "body": "One family, Source Serif 4, for every role. Hierarchy is size, weight, italic and tracking.", "section": "typography" },
+      { "name": "The Apparatus Rule", "body": "Metadata about a thing (status, version, page, count, action) is set as a tracked uppercase label; content itself (names, answers, quotes) is never set that way.", "section": "typography" },
+      { "name": "The Flat Page Rule", "body": "No box-shadow, no blur, no raised cards. If something needs to stand apart, rule it off.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep every surface on Bone Paper and separate content with 1px rules: ink for frame edges, Soft Rule within columns.",
+      "Do spend Rubric Vermilion only on keys, actions, focus and failure.",
+      "Do set all metadata and button labels as tracked uppercase apparatus (0.68rem, 0.2em tracking).",
+      "Do give every cited claim a rail key, a binding and a margin note quoting document, version and page.",
+      "Do treat \"not found\" as a full entry: plain answer text, an empty detent on the rail, and a \"No source\" note.",
+      "Do use the damped curve (cubic-bezier(0.22, 1, 0.36, 1)) for transitions and honour reduced motion."
+    ],
+    "donts": [
+      "Don't use chat bubbles, avatars or left/right message alignment; entries are set text.",
+      "Don't round any corner or add any shadow.",
+      "Don't introduce a second typeface; vary size, weight, italic and tracking instead.",
+      "Don't use filled panels or tinted cards to group content.",
+      "Don't use vermilion for decoration or emphasis that is not a key, action or failure."
+    ]
+  }
+}

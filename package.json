@@ -1,0 +1,12 @@
+{
+  "name": "distributed-rag",
+  "private": true,
+  "packageManager": "pnpm@12.9.1",
+  "scripts": {
+    "dev:api": "pnpm --filter api dev",
+    "dev:worker": "pnpm --filter api worker",
+    "dev:web": "pnpm --filter web dev",
+    "test": "pnpm --filter api test",
+    "typecheck": "pnpm --filter api typecheck"
+  }
+}
